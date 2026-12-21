@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ringline Fuel Run</title>
+<meta name="description" content="Thread 14 gold rings over a river valley before the fuel runs dry, then land on the home runway.">
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #0b1c2c; overflow: hidden; }
+  #wrap { position: fixed; inset: 0; display: grid; place-items: center;
+          background: radial-gradient(120% 100% at 50% 0%, #173a55 0%, #0b1c2c 70%); }
+  canvas { width: min(100vw, calc(100vh * 16 / 9)); height: auto; aspect-ratio: 16 / 9;
+           box-shadow: 0 18px 60px rgba(0,0,0,.55); border-radius: 6px; background: #87b7d9; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
